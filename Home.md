@@ -3,9 +3,13 @@ Welcome to the Laplace wiki!
 
 # Allowed acceptable actions 
 
-All actions are restricted tot the `ast parsed` objects 
-1. ast.Add 
-2. ast.Sub
-3. ast.Mul
-4. ast.Div
-5. ast.Pow
+All actions are restricted to the `ast parsed` objects 
+where one can do the following operations in `python`:
+1. Add `Add`
+2. Subtract `Sub`
+3. Multiply `Mul`
+4. Division `Div`
+5. Power `Pow`
+
+Hence, using the `ast` package, one could do the `5` mentioned operations, with the ease of use.
+
